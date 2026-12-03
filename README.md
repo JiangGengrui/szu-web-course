@@ -15,6 +15,7 @@
 | `week11/` | 第 11 周实验：V4.0 React 组件化重构，拆成 Form / List / Item / App 四个组件 |
 | `week12/` | V3.1 —— 实验二 Part 3：关键字搜索、实时统计、HTML5 拖拽排序与持久化 |
 | `week12-context/` | 第 12 周 AI 协作日志：V4.0 Context 主题切换（light / dark）+ `useEffect` 惰性初始化持久化 |
+| `week13/` | 第 13 周 AI 协作日志：V4.0 RC —— React Router 三页面（`/`、`/todos`、`*`）+ 生产构建验证 |
 
 > `week12/` 与 `week12-context/` 是两个不同作业：前者是实验二的 V3.1 迭代，后者是第 12 周协作日志的 V4.0（Context 主题）。目录名以 `-context` 后缀区分，避免互相覆盖。
 
