@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办事项 V4.0 —— 自定义 Hook 与渲染优化</title>
+    <!-- 内联 SVG 图标：不加这一行，浏览器会自动请求 /favicon.ico，
+         而 vite preview 对静态文件不做 SPA fallback，控制台里就永远挂一条 404。
+         路由验证时这条红字会盖住真正的报错，所以先把它消掉。 -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%234874CB'/%3E%3Cpath d='M4 8.5l2.5 2.5L12 5.5' stroke='%23fff' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- React 挂载点：整个页面由 src/main.tsx → App（含 BrowserRouter）渲染出来，
+     这里只有一个空 div，不再有手写的 ul/li -->
+<div id="root"></div>
+
+<script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
